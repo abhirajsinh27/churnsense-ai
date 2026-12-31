@@ -1,0 +1,25 @@
+# Virtual environments
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment & Streamlit secrets
+.env
+.streamlit/secrets.toml
+
+# Testing & OS artifacts
+.pytest_cache/
+.DS_Store
+Thumbs.db
+
+# Generated ZIP archive
+ChurnSense-AI-Project.zip
+
+# Note: Do NOT ignore artifacts/ so trained models can be committed for Streamlit Cloud deployment.
